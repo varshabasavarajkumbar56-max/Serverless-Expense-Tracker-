@@ -39,3 +39,18 @@ Frontend implementation and AWS backend configuration are included. Full cloud c
 Author
 
 CSE Student Project
+
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Add Expense
+![Add Expense](add-expense.png)
+
+### Recent Transactions
+![Recent Transactions](recent-transactions.png)
+
+### System Architecture
+![System Architecture](system-architecture.png)
