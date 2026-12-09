@@ -44,7 +44,7 @@ CSE Student Project
 ## Project Screenshots
 
 ### Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ### Add Expense
 ![Add Expense](add-expense.png)
@@ -53,4 +53,4 @@ CSE Student Project
 ![Recent Transactions](recent-transactions.png)
 
 ### System Architecture
-![System Architecture](system-architecture.png)
+![System Architecture](system-architecture.png.jpeg)
